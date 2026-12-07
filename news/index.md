@@ -1,5 +1,16 @@
 # Changelog
 
+## processLM 0.0.13
+
+### Monte Carlo draws
+
+- Copy refreshed from `randomGaussian` 0.9.5 (`f52bdb7`):
+  `.RandomGaussianEigen()` uses the symmetric square root, so the draws
+  of `.MCLM()` no longer depend on the signs of the eigenvectors, which
+  can change with the number of BLAS threads. With the default
+  `decomposition = "eigen"`, the draws for a fixed seed differ from
+  0.0.12; their distribution is the same.
+
 ## processLM 0.0.12
 
 ### Monte Carlo draw counts

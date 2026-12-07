@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">processLM</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.12</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.0.13</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -34,6 +34,13 @@
       <small>Source: <a href="https://github.com/ijapesigan/processLM/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.0.13" id="processlm-0013">processLM 0.0.13<a class="anchor" aria-label="anchor" href="#processlm-0013"></a></h2>
+<div class="section level3">
+<h3 id="monte-carlo-draws-0-0-13">Monte Carlo draws<a class="anchor" aria-label="anchor" href="#monte-carlo-draws-0-0-13"></a></h3>
+<ul><li>Copy refreshed from <code>randomGaussian</code> 0.9.5 (<code>f52bdb7</code>): <code>.RandomGaussianEigen()</code> uses the symmetric square root, so the draws of <code>.MCLM()</code> no longer depend on the signs of the eigenvectors, which can change with the number of BLAS threads. With the default <code>decomposition = "eigen"</code>, the draws for a fixed seed differ from 0.0.12; their distribution is the same.</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.0.12" id="processlm-0012">processLM 0.0.12<a class="anchor" aria-label="anchor" href="#processlm-0012"></a></h2>
 <div class="section level3">
