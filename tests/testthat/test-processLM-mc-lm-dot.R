@@ -44,6 +44,30 @@ lapply(
         }
       )
       testthat::test_that(
+        desc = paste(text, "eigen and svd give the same draws"),
+        code = {
+          # both use the symmetric square root: no sign of an eigenvector
+          full <- scale
+          full[1, 2] <- full[2, 1] <- 0.004
+          full[4, 6] <- full[6, 4] <- -0.003
+          Draws <- function(decomposition) {
+            processLM:::.MCLM(
+              scale = full,
+              location = location,
+              p = 2,
+              R = 50,
+              decomposition = decomposition,
+              seed = 42
+            )$thetahatstar
+          }
+          testthat::expect_equal(
+            object = Draws(decomposition = "eigen"),
+            expected = Draws(decomposition = "svd"),
+            tolerance = 1e-10
+          )
+        }
+      )
+      testthat::test_that(
         desc = paste(text, "fixed regressors"),
         code = {
           out <- processLM:::.MCLM(
