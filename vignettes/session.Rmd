@@ -1,7 +1,7 @@
 ---
 title: "processLM: Session"
 author: "Ivan Jacob Agaloos Pesigan"
-date: "2026-12-08 04:32:10 UTC"
+date: "2026-12-08 19:57:01 UTC"
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{processLM: Session}
@@ -482,7 +482,7 @@ utils::installed.packages()[, c("Package", "Version")]
 #> Socket(s):                               1
 #> Stepping:                                0
 #> Frequency boost:                         enabled
-#> CPU(s) scaling MHz:                      70%
+#> CPU(s) scaling MHz:                      92%
 #> CPU max MHz:                             5060.9761
 #> CPU min MHz:                             1219.5129
 #> BogoMIPS:                                4990.76
@@ -520,7 +520,7 @@ utils::installed.packages()[, c("Package", "Version")]
 
 ```
 #>                total        used        free      shared  buff/cache   available
-#> Mem:            44Gi        30Gi       7.7Gi       9.6Mi       7.3Gi        14Gi
-#> Swap:           22Gi       4.5Mi        22Gi
-#> Total:          66Gi        30Gi        30Gi
+#> Mem:            44Gi       6.7Gi        28Gi        11Mi       9.4Gi        37Gi
+#> Swap:           22Gi       2.9Mi        22Gi
+#> Total:          66Gi       6.7Gi        51Gi
 ```
