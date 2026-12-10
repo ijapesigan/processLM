@@ -6,9 +6,11 @@ lapply(
   FUN = function(k) {
     p <- k - 1
     q <- p + 1 + p * (p + 1) / 2
-    location <- c(rep(x = 0.1, times = p), 1, as.vector(x = diag(x = p))[
-      lower.tri(x = diag(x = p), diag = TRUE)
-    ])
+    location <- c(
+      rep(x = 0.1, times = p), 1, as.vector(x = diag(x = p))[
+        lower.tri(x = diag(x = p), diag = TRUE)
+      ]
+    )
     print(
       x = bench::mark(
         processLM:::.MCLM(
