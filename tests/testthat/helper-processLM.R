@@ -39,8 +39,10 @@
 }
 
 # Model-implied covariance matrix of (y, x) from (beta, sigmasq, vech(Sigma_X)).
-.PLMSigmaofTheta <- function(theta,
-                             p) {
+.PLMSigmaofTheta <- function(
+  theta,
+  p
+) {
   beta <- theta[seq_len(length.out = p)]
   sigmasq <- theta[p + 1]
   sigmacapx <- matrix(data = 0, nrow = p, ncol = p)
