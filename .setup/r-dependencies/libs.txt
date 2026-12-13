@@ -1,0 +1,6 @@
+dataSets
+linearAlgebra
+randomGaussian
+rhoMatrix
+semmcci
+strRegression
