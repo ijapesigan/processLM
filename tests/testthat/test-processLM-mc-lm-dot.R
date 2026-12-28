@@ -1,8 +1,7 @@
 ## ---- test-processLM-mc-lm-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     if (.PLMCompiled()) {
@@ -110,8 +109,12 @@ lapply(
           testthat::expect_equal(
             object = names(x = out$screen),
             expected = c(
-              "requested", "retained", "rejected",
-              "redraws", "exhausted", "iter"
+              "requested",
+              "retained",
+              "rejected",
+              "redraws",
+              "exhausted",
+              "iter"
             )
           )
           testthat::expect_true(object = out$screen[["rejected"]] > 0)

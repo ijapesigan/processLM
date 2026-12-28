@@ -4,7 +4,7 @@ author: "Ivan Jacob Agaloos Pesigan"
 date: "`r format(Sys.time(), '%Y-%m-%d %H:%M:%S')`"
 output: rmarkdown::html_vignette
 bibliography: "vignettes.bib"
-csl: https://raw.githubusercontent.com/citation-style-language/styles/master/apa.csl
+csl: apa.csl
 nocite: |
   @RCoreTeam-2026
 vignette: >
